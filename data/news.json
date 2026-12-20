@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 01:09:07",
+  "last_updated": "2026-12-20 05:58:28",
   "article_count": 20,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -21,7 +21,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -32,7 +32,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -43,7 +43,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -54,7 +54,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -65,7 +65,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -76,7 +76,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -87,7 +87,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -98,7 +98,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -109,18 +109,29 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 00:05:23 GMT",
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
+      "language": "unknown"
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 02:00:53 GMT",
+      "source_name": "BBC News",
+      "region": "🌍 World",
+      "category": "Новости",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -131,7 +142,18 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
+      "language": "unknown"
+    },
+    {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 17:22:40 GMT",
+      "source_name": "BBC News",
+      "region": "🌍 World",
+      "category": "Новости",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -142,7 +164,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -153,7 +175,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -164,7 +186,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -175,29 +197,18 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 12:37:58 GMT",
-      "source_name": "BBC News",
-      "region": "🌍 World",
-      "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
-      "language": "unknown"
-    },
-    {
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing in...",
       "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 20:38:17 GMT",
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     },
     {
@@ -208,18 +219,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
-      "language": "unknown"
-    },
-    {
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 13:01:23 GMT",
-      "source_name": "BBC News",
-      "region": "🌍 World",
-      "category": "Новости",
-      "fetched_at": "2026-12-20 01:09:07",
+      "fetched_at": "2026-12-20 05:58:28",
       "language": "unknown"
     }
   ]
