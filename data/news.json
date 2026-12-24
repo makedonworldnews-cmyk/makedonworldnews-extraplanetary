@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 00:27:58",
+  "last_updated": "2026-12-24 04:38:35",
   "article_count": 20,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:57",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -21,7 +21,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:57",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -32,7 +32,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:57",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -43,7 +43,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:57",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -54,7 +54,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:57",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -65,7 +65,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:57",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -76,7 +76,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:57",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -87,7 +87,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:57",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -98,7 +98,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:57",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -109,7 +109,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:57",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -120,18 +120,51 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:58",
+      "fetched_at": "2026-12-24 04:38:35",
+      "language": "unknown"
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 00:39:29 GMT",
+      "source_name": "BBC News",
+      "region": "🌍 World",
+      "category": "Новости",
+      "fetched_at": "2026-12-24 04:38:35",
+      "language": "unknown"
+    },
+    {
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 23:54:02 GMT",
+      "source_name": "BBC News",
+      "region": "🌍 World",
+      "category": "Новости",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
       "title": "Severe weather sweeps across US on busiest travel day before Christmas",
       "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
       "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 22:16:20 GMT",
+      "published": "Thu, 24 Dec 2026 01:46:12 GMT",
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:58",
+      "fetched_at": "2026-12-24 04:38:35",
+      "language": "unknown"
+    },
+    {
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 19:55:03 GMT",
+      "source_name": "BBC News",
+      "region": "🌍 World",
+      "category": "Новости",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -142,7 +175,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:58",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -153,7 +186,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:58",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -164,7 +197,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:58",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -175,7 +208,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:58",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     },
     {
@@ -186,40 +219,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:58",
-      "language": "unknown"
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 15:26:37 GMT",
-      "source_name": "BBC News",
-      "region": "🌍 World",
-      "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:58",
-      "language": "unknown"
-    },
-    {
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 11:09:01 GMT",
-      "source_name": "BBC News",
-      "region": "🌍 World",
-      "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:58",
-      "language": "unknown"
-    },
-    {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 10:54:54 GMT",
-      "source_name": "BBC News",
-      "region": "🌍 World",
-      "category": "Новости",
-      "fetched_at": "2026-12-24 00:27:58",
+      "fetched_at": "2026-12-24 04:38:35",
       "language": "unknown"
     }
   ]
