@@ -1,7 +1,84 @@
 {
-  "last_updated": "2026-12-26 15:35:04",
+  "last_updated": "2026-12-26 20:05:00",
   "article_count": 20,
   "articles": [
+    {
+      "title": "Од чистачка за една фунта на час до принцеза: Необичната приказна за Дајана пред да влезе во кралското семејство",
+      "summary": "Пред да стане една од најпознатите жени во светот и принцеза на Велс, Лејди Дајана Спенсер имала сосема поинакво секојдневие. На само 18 години, додек...",
+      "link": "https://makfax.com.mk/top/od-chistachka-za-edna-funta-na-chas-do-princeza-neobichnata-prikazna-za-dajana-pred-da-vleze-vo-kralskoto-semejstvo/",
+      "published": "Sat, 26 Dec 2026 18:31:48 +0000",
+      "source_name": "МАКФАКС",
+      "region": "🏔️ Балкан",
+      "category": "Новости",
+      "fetched_at": "2026-12-26 20:05:00",
+      "language": "unknown"
+    },
+    {
+      "title": "Мисајловски: Следната година платите во Армијата ќе бидат повисоки за 10 отсто",
+      "summary": "Платите на припадниците на Армијата и вработените во Министерството за одбрана ќе се зголемат за 10 отсто следната година. Ова го најави министерот за...",
+      "link": "https://makfax.com.mk/makedonija/misajlovski-slednata-godina-platite-vo-armijata-ke-bidat-povisoki-za-10-otsto/",
+      "published": "Sat, 26 Dec 2026 18:26:07 +0000",
+      "source_name": "МАКФАКС",
+      "region": "🏔️ Балкан",
+      "category": "Новости",
+      "fetched_at": "2026-12-26 20:05:00",
+      "language": "unknown"
+    },
+    {
+      "title": "Новогодишната елка повторно блесна под водите на Охридското Езеро, посветена е на децата со ретки болести",
+      "summary": "Нуркачкиот центар „Амфора“ и оваа година ја продолжи традицијата на украсување новогодишна елка под водите на Охридското Езеро. Необичната празнична а...",
+      "link": "https://makfax.com.mk/makedonija/novogodishnata-elka-povtorno-blesna-pod-vodite-na-ohridskoto-ezero-posvetena-e-na-decata-so-retki-bolesti/",
+      "published": "Sat, 26 Dec 2026 17:51:29 +0000",
+      "source_name": "МАКФАКС",
+      "region": "🏔️ Балкан",
+      "category": "Новости",
+      "fetched_at": "2026-12-26 20:05:00",
+      "language": "unknown"
+    },
+    {
+      "title": "ЕСМ: Нема зголемување на цената на струјата, пондерираната цена останува 67,7 евра за мегават-час",
+      "summary": "АД ЕСМ ги демантира тврдењата на СДСМ дека ја зголемила цената на електричната енергија што му ја продава на универзалниот снабдувач ЕВН Хоум, оценува...",
+      "link": "https://makfax.com.mk/makedonija/esm-nema-zgolemuvanje-na-cenata-na-strujata-ponderiranata-cena-ostanuva-677-evra-za-megavat-chas/",
+      "published": "Sat, 26 Dec 2026 16:53:16 +0000",
+      "source_name": "МАКФАКС",
+      "region": "🏔️ Балкан",
+      "category": "Новости",
+      "fetched_at": "2026-12-26 20:05:00",
+      "language": "unknown"
+    },
+    {
+      "title": "Седум српски студенти пријавиле шпионирање со „Пегазус“ и „НОВИ2“, бараат истрага против БИА и полицијата",
+      "summary": "Седум членови на студентското движење во Србија поднеле кривични пријави поради сомневања дека нивните мобилни телефони биле шпионирани со софистицира...",
+      "link": "https://makfax.com.mk/svet/sedum-srpski-studenti-prijavile-shpioniranje-so-pegazus-i-novi2-baraat-istraga-protiv-bia-i-policijata/",
+      "published": "Sat, 26 Dec 2026 16:16:14 +0000",
+      "source_name": "МАКФАКС",
+      "region": "🏔️ Балкан",
+      "category": "Новости",
+      "fetched_at": "2026-12-26 20:05:00",
+      "language": "unknown"
+    },
+    {
+      "title": "МОН до СДСМ: Седум години не ги решававте проблемите во образованието, сега прифаќаме дебата за интерпелацијата на Јаневска",
+      "summary": "Министерството за образование и наука реагираше на најавата на СДСМ дека ќе поднесе интерпелација за министерката Весна Јаневска, оценувајќи дека акту...",
+      "link": "https://makfax.com.mk/makedonija/mon-do-sdsm-sedum-godini-ne-gi-reshavavte-problemite-vo-obrazovanieto-sega-prifakame-debata-za-interpelacijata-na-janevska/",
+      "published": "Sat, 26 Dec 2026 15:01:57 +0000",
+      "source_name": "МАКФАКС",
+      "region": "🏔️ Балкан",
+      "category": "Новости",
+      "fetched_at": "2026-12-26 20:05:00",
+      "language": "unknown"
+    },
+    {
+      "title": "Родителите на загинатите во „Пулс“ со емотивна порака: „Нашите деца имаа право на живот, ние имаме право на правда“",
+      "summary": "Во пресрет на Новата година, родителите на загинатите во трагедијата во кабарето „Пулс“ упатија емотивно обраќање до јавноста, барајќи достоинствен тр...",
+      "link": "https://makfax.com.mk/makedonija/roditelite-na-zaginatite-vo-puls-so-emotivna-poraka-nashite-deca-imaa-pravo-na-zhivot-nie-imame-pravo-na-pravda/",
+      "published": "Sat, 26 Dec 2026 14:58:13 +0000",
+      "source_name": "МАКФАКС",
+      "region": "🏔️ Балкан",
+      "category": "Новости",
+      "fetched_at": "2026-12-26 20:05:00",
+      "language": "unknown"
+    },
     {
       "title": "Двајца напаѓачи претепале 29-годишен тетовец во Чаир по недоразбирање во сообраќајот",
       "summary": "Двајца непознати напаѓачи физички нападнале 29-годишен жител на Тетово и му го оштетиле возилото по недоразбирање во сообраќајот во скопската населба ...",
@@ -10,7 +87,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
+      "fetched_at": "2026-12-26 20:05:00",
       "language": "unknown"
     },
     {
@@ -21,7 +98,7 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
+      "fetched_at": "2026-12-26 20:05:00",
       "language": "unknown"
     },
     {
@@ -32,117 +109,73 @@
       "source_name": "МАКФАКС",
       "region": "🏔️ Балкан",
       "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
+      "fetched_at": "2026-12-26 20:05:00",
       "language": "unknown"
     },
     {
-      "title": "По Холивуд, и Сиетл ќе се чисти со машини произведени во БРАКО",
-      "summary": "Градот Сиетл, еден од најголемите градови на западниот брег на САД, е нов клиент на Грин Машинс, компанијата на БРАКО од Велес. БРАКОГрадските власти ...",
-      "link": "https://makfax.com.mk/makedonija/po-holivud-i-sietl-ke-se-chisti-so-mashini-proizvedeni-vo-brako/",
-      "published": "Sat, 26 Dec 2026 13:58:03 +0000",
-      "source_name": "МАКФАКС",
-      "region": "🏔️ Балкан",
-      "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
-      "language": "unknown"
-    },
-    {
-      "title": "Приведен скопјанец, преку ТикТок поттикнувал на учество во странска паравоена формација",
-      "summary": "Едно лице е лишено од слобода под сомнение дека преку социјалната мрежа „ТикТок“ поттикнувало на учество во странска паравоена формација, соопшти дене...",
-      "link": "https://makfax.com.mk/crna-hronika/priveden-skopjanec-preku-tiktok-pottiknuval-na-uchestvo-vo-stranska-paravoena-formacija/",
-      "published": "Sat, 26 Dec 2026 13:51:21 +0000",
-      "source_name": "МАКФАКС",
-      "region": "🏔️ Балкан",
-      "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
-      "language": "unknown"
-    },
-    {
-      "title": "(Видео) Дефект на жичарница во Турција, 64 лица останале заробени во кабините, спасени се 48",
-      "summary": "Шеесет и четири лица останале заробени во кабините на жичарница во скијачкиот центар Улудаг, во турскиот град Бурса, по дефект на системот. Досега се ...",
-      "link": "https://makfax.com.mk/svet/video-defekt-na-zhicharnica-vo-turcija-64-lica-ostanale-zarobeni-vo-kabinite-spaseni-se-48/",
-      "published": "Sat, 26 Dec 2026 13:47:53 +0000",
-      "source_name": "МАКФАКС",
-      "region": "🏔️ Балкан",
-      "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
-      "language": "unknown"
-    },
-    {
-      "title": "Скопјанка тешко повредена при извршување работни задачи на Клиниката за неврологија",
-      "summary": "Четириесет и петгодишна скопјанка се здобила со тешки телесни повреди додека извршувала работни задачи на Одделот за неврологија во Скопје. Случајот б...",
-      "link": "https://makfax.com.mk/crna-hronika/skopjanka-teshko-povredena-pri-izvrshuvanje-rabotni-zadachi-na-klinikata-za-nevrologija/",
-      "published": "Sat, 26 Dec 2026 12:50:10 +0000",
-      "source_name": "МАКФАКС",
-      "region": "🏔️ Балкан",
-      "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
-      "language": "unknown"
-    },
-    {
-      "title": "Филипче: Од јануари сметките за струја ќе бидат повисоки за 2.000 до 4.000 денари",
-      "summary": "Претседателот на СДСМ, Венко Филипче, денеска на прес-конференција ја обвини Владата за лошо менаџирање на енергетскиот сектор, оценувајќи дека зголем...",
-      "link": "https://makfax.com.mk/makedonija/filipche-od-januari-smetkite-za-struja-ke-bidat-povisoki-za-2-000-do-4-000-denari/",
-      "published": "Sat, 26 Dec 2026 12:46:47 +0000",
-      "source_name": "МАКФАКС",
-      "region": "🏔️ Балкан",
-      "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
-      "language": "unknown"
-    },
-    {
-      "title": "Родител тврди дека непознат маж сексуално вознемирувал две девојки во Маџари, апелира родителите да внимаваат",
-      "summary": "Александар Николовски, родител од Скопје, преку објава на Фејсбук информира дека неговата ќерка и нејзина другарка биле мета на сексуално вознемирувањ...",
-      "link": "https://makfax.com.mk/makedonija/roditel-tvrdi-deka-nepoznat-mazh-seksualno-voznemiruval-dve-devojki-vo-madhari-apelira-roditelite-da-vnimavaat/",
-      "published": "Sat, 26 Dec 2026 12:41:32 +0000",
-      "source_name": "МАКФАКС",
-      "region": "🏔️ Балкан",
-      "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
-      "language": "unknown"
-    },
-    {
-      "title": "Приведен 36-годишник од Струмица по пријава за агресивно однесување кон семејството",
-      "summary": "Триесет и шестгодишен жител на Струмица бил лишен од слобода по пријава дека агресивно се однесувал кон членови на своето семејство. Од СВР Струмица и...",
-      "link": "https://makfax.com.mk/crna-hronika/priveden-36-godishnik-od-strumica-po-prijava-za-agresivno-odnesuvanje-kon-semejstvoto/",
-      "published": "Sat, 26 Dec 2026 12:38:23 +0000",
-      "source_name": "МАКФАКС",
-      "region": "🏔️ Балкан",
-      "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
-      "language": "unknown"
-    },
-    {
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 13:05:14 GMT",
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
+      "fetched_at": "2026-12-26 20:05:00",
       "language": "unknown"
     },
     {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 13:50:26 GMT",
+      "published": "Sat, 26 Dec 2026 16:48:08 GMT",
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
+      "fetched_at": "2026-12-26 20:05:00",
+      "language": "unknown"
+    },
+    {
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 18:27:47 GMT",
+      "source_name": "BBC News",
+      "region": "🌍 World",
+      "category": "Новости",
+      "fetched_at": "2026-12-26 20:05:00",
+      "language": "unknown"
+    },
+    {
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 18:18:43 GMT",
+      "source_name": "BBC News",
+      "region": "🌍 World",
+      "category": "Новости",
+      "fetched_at": "2026-12-26 20:05:00",
+      "language": "unknown"
+    },
+    {
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 16:14:23 GMT",
+      "source_name": "BBC News",
+      "region": "🌍 World",
+      "category": "Новости",
+      "fetched_at": "2026-12-26 20:05:00",
       "language": "unknown"
     },
     {
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
       "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 08:34:20 GMT",
+      "published": "Sat, 26 Dec 2026 15:19:58 GMT",
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
+      "fetched_at": "2026-12-26 20:05:00",
       "language": "unknown"
     },
     {
@@ -153,7 +186,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
+      "fetched_at": "2026-12-26 20:05:00",
       "language": "unknown"
     },
     {
@@ -164,7 +197,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
+      "fetched_at": "2026-12-26 20:05:00",
       "language": "unknown"
     },
     {
@@ -175,7 +208,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
+      "fetched_at": "2026-12-26 20:05:00",
       "language": "unknown"
     },
     {
@@ -186,40 +219,7 @@
       "source_name": "BBC News",
       "region": "🌍 World",
       "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
-      "language": "unknown"
-    },
-    {
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-      "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 07:05:51 GMT",
-      "source_name": "BBC News",
-      "region": "🌍 World",
-      "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
-      "language": "unknown"
-    },
-    {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 21:15:05 GMT",
-      "source_name": "BBC News",
-      "region": "🌍 World",
-      "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
-      "language": "unknown"
-    },
-    {
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 00:22:28 GMT",
-      "source_name": "BBC News",
-      "region": "🌍 World",
-      "category": "Новости",
-      "fetched_at": "2026-12-26 15:35:04",
+      "fetched_at": "2026-12-26 20:05:00",
       "language": "unknown"
     }
   ]
